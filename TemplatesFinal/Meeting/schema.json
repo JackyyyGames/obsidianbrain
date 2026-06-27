@@ -1,0 +1,7 @@
+{
+  "type": "meeting",
+  "folder": "Meetings",
+  "filename": "{{date}} {{company}} - {{topic}}.md",
+  "required": ["date", "company", "topic"],
+  "fields": ["date", "company", "topic", "summary", "participants", "decisions", "action_items", "open_points", "references"]
+}

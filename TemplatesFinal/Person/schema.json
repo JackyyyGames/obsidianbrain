@@ -1,0 +1,7 @@
+{
+  "type": "person",
+  "folder": "People",
+  "filename": "{{name}}.md",
+  "required": ["name"],
+  "fields": ["name", "company", "company_link", "position", "phone", "email", "notes"]
+}

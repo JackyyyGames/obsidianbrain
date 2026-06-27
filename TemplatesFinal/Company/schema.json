@@ -1,0 +1,7 @@
+{
+  "type": "company",
+  "folder": "Companies",
+  "filename": "{{name}}.md",
+  "required": ["name"],
+  "fields": ["name", "overview", "contacts", "projects", "notes"]
+}
